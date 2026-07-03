@@ -1,0 +1,7 @@
+interface:
+  display_name: "Анализ сайтов"
+  short_description: "Маркетинговый анализ сайтов и конкурентов"
+  default_prompt: "Use $website-competitive-analysis to analyze this website and save a clear Markdown report in reports/."
+
+policy:
+  allow_implicit_invocation: true
